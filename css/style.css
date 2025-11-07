@@ -1,0 +1,686 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    border: none;
+    outline: none;
+    font-family: "Roboto Slab", serif;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    scroll-behavior: smooth;
+}
+
+header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 81rem;
+    padding: 30px 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+
+header ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9;
+}
+
+header ul li{
+    list-style: none;
+    margin-left: 20px;
+}
+
+header ul li a{
+    text-decoration: none;
+    padding: 6px 15px;
+    color: #fff;
+    border-radius: 20px;
+    transition: 0.3s ease;
+}
+
+header ul li a:hover{
+    background-color: #fff;
+    color: #C1121F;
+    transition: 1.3s ease;
+}
+
+h1,h2,h3,h5,h6{
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+    font-weight: 900;
+    color: #000;
+    transition: 0.6s ease;
+    z-index: 2;
+}
+
+h1:hover{
+    transform: scale(1.1);
+    cursor: default;
+
+}
+
+h2.sbn{
+  color: #fff;
+  max-height: 500px;
+  max-width: 90rem;
+}
+
+p.ideia{
+    text-align: center;
+    scale: 10rem;
+    margin-left: auto;
+    margin-right: auto;
+    font-weight: 900rem;
+    color: #fff;
+    transition: 0.6s ease;
+    z-index: 2;
+}
+
+p.ideia:hover{
+    transform: scale(1.1);
+    cursor: default;
+}
+
+main{
+    display: block;
+    background-color: #fff;
+}
+
+.container{
+    width: 100%;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+section.module p{
+    margin-bottom: 40px;
+}
+
+section.module:last-child{
+    margin-bottom: 0;
+}
+
+section.module h2{
+    margin-bottom: 40px;
+    font-size: 30px;
+}
+
+section.module.content{
+    padding: 40px 0;
+    background-color: #edf2fb;
+}
+
+section.module.parallax{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100vh !important;
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+    background-position: 50% 50%;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+}
+
+section.module.parallax:after{
+    content: "";
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    z-index: 1;
+    background: linear-gradient(to bottom, rgba(0,0,0,0) 0, rgba(0,0,0,0) 40%, #000 100%);
+}
+
+section.module.parallax-1{
+    background-image: url(https://nutritotal.com.br/pro/wp-content/uploads/2017/05/tratamento-de-hipertensao-arterial-1024x410.png);
+}
+
+section.module.parallax-2{
+    background-image: url(https://www.paxbahia.com.br/images/bl/hipertensao-arterial.jpg)
+}
+
+section.module.parallax-3{
+    background-image: url(https://www.mdsaude.com/wp-content/uploads/hipertensao-risco-1200x678.jpg)
+}
+
+section.module.parallax h1{
+    color: #fff;
+    text-align: center;
+    font-size: 80px;    
+}
+
+
+
+#supportButton {
+  position: fixed;
+  bottom: 25px;
+  left: 25px;
+  background-color: #fff;
+  color: #000;
+  border: none;
+  border-radius: 25px;
+  padding: 10px 20px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  z-index: 9999;
+  transition: 0.2s ease;
+}
+
+#supportButton:hover {
+  background-color: #ffffff;
+  color: #C1121F;
+  transform: scale(1.1);
+}
+
+#supportChat {
+  position: fixed;
+  bottom: 80px;
+  left: 25px;
+  width: 300px;
+  background-color: #ffffff;
+  color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.4);
+  display: none;
+  flex-direction: column;
+  z-index: 9999;
+}
+
+#supportChat .header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #C1121F;
+  padding: 10px;
+  border-radius: 10px 10px 0 0;
+
+}
+
+#supportChat textarea {
+  width: 90%;
+  margin: 10px auto;
+  height: 60px;
+  border-radius: 8px;
+  border: none;
+  padding: 8px;
+  resize: none;
+  font-family: sans-serif;
+}
+
+#supportChat .sendBtn {
+  margin: 0 10px 10px 10px;
+  background-color: #585858;
+  border: none;
+  color: white;
+  border-radius: 8px;
+  padding: 8px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+#supportChat .sendBtn:hover {
+  background-color: #C1121F;
+  transform: scale(1.02);
+}
+
+#closeChat {
+  border-radius: 20px;
+  color: #585858;
+}
+
+#closeChat:hover{
+  transform: scale(1.02);
+  color: #C1121F;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 20px;
+  z-index: 99;
+}
+
+.social-icons .icon {
+  font-size: 30px;
+  color: white !important;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.social-icons .icon:hover {
+  transform: scale(1.2);
+}
+
+.social-icons .whatsapp:hover {
+  color: #25D366 !important;
+}
+
+.social-icons .instagram:hover {
+  color: #E1306C !important;
+}
+
+.teams:hover {
+  color: #464EB8 !important;
+}
+
+.menu-btn {
+  cursor: pointer;
+  width: 35px;
+  height: 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  z-index: 1001;
+  position: relative;
+}
+
+.bar {
+  height: 4px;
+  width: 100%;
+  background: #fff;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+}
+
+.menu-btn.active .bar:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 6px);
+}
+.menu-btn.active .bar:nth-child(2) {
+  opacity: 0;
+}
+.menu-btn.active .bar:nth-child(3) {
+  transform: rotate(-45deg) translate(-6px, 3px);
+}
+
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: -260px;
+  width: 260px;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 60px;
+  transition: left 0.4s ease;
+  box-shadow: 2px 0 10px rgba(0,0,0,0.4);
+  z-index: 1000;
+}
+
+.sidebar.active {
+  left: 0;
+}
+
+.sidebar ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  width: 100%;
+  padding: 0;
+  margin-top: 80px;
+  padding-right: 30px;
+}
+
+.sidebar li a {
+  text-decoration: none;
+  color: #fff;
+  font-size: 1.5em;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+.sidebar li a:hover {
+  color: #C1121F;
+  letter-spacing: 1px;
+}
+
+.sidebar, .menu-btn {
+  position: fixed;
+}
+
+/* ===== Seção de Contato ===== */
+.contato-section {
+  padding: 4em 1em;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.contato-section h2 {
+  font-size: 2em;
+  color: #000;
+  margin-bottom: 1.5em;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  align-self: center;
+  gap: 10px;
+  padding-inline: 2em;
+  padding-bottom: 0.4em;
+  background-color: #fff;
+  border-radius: 20px;
+  border-bottom: 6px solid #C1121F;
+
+}
+
+.form-heading {
+  text-align: center;
+  margin: 2em;
+  color: #C1121F;
+  font-size: 2em;
+  background-color: transparent;
+  font-weight: 500;
+  align-self: center;
+}
+
+.form-field {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5em;
+  border-radius: 10px;
+  padding: 0.6em;
+  border: none;
+  outline: none;
+  color: #000;
+  background-color: #edf2fb;
+}
+
+.input-field {
+  background: none;
+  border: none;
+  outline: none;
+  width: 100%;
+  color: #000;
+  padding-inline: 1em;
+}
+
+.sendMessage-btn {
+  cursor: pointer;
+  margin-bottom: 3em;
+  padding: 1em;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  background-color: transparent;
+  color: #C1121F;
+  font-weight: bold;
+  outline: 1.5px solid #C1121F;
+  transition: all ease-in-out 0.3s;
+}
+
+.sendMessage-btn:hover {
+    transform: scale(1.01) translateY(-5px);
+    color: #fff;
+    background-color: #C1121F;
+    box-shadow: 0 0 15px #C1121F;
+}
+
+.form-card1 {
+  transform: scale(1.3);
+  border-radius: 22px;
+  transition: all 0.3s ease;
+}
+
+
+.form-card2 {
+  border-radius: 0;
+  transition: all 0.2s;
+}
+
+.form-card2:hover {
+  transform: scale(0.98);
+  border-radius: 20px;
+}
+
+.hipertensao-card {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 1.25rem 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(10, 10, 20, 0.08);
+  background: linear-gradient(135deg, #ffffff 0%, #f7fbff 100%);
+  border-left: 6px solid #C1121F;
+  line-height: 1.55;
+}
+
+.hipertensao-card header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.6rem;
+}
+
+.hipertensao-card h3 {
+  margin: 0;
+  font-size: 1.05rem;
+  letter-spacing: -0.2px;
+}
+
+.hipertensao-card .lead {
+  margin: 0.35rem 0 0.8rem 0;
+  font-weight: 600;
+  color: #24303a;
+}
+
+.hipertensao-card ul {
+  margin: 0;
+  padding-left: 1.1rem;
+}
+
+.hipertensao-card ul li {
+  margin: 0.35rem 0;
+  font-size: 0.95rem;
+}
+
+.highlight {
+  display: inline-block;
+  margin-top: 0.9rem;
+  padding: 0.35rem 0.6rem;
+  border-radius: 999px;
+  font-weight: 600;
+  background: rgba(228, 75, 75, 0.08);
+  color: #C1121F;
+  font-size: 0.86rem;
+}
+
+footer{
+  color: #f7e1d7;
+  text-align: center;
+  size: 1rem;
+}
+
+/* @midia */
+
+@media (max-width: 768px) {
+
+  header {
+    width: 100%;
+    padding: 20px 30px;
+    flex-direction: column;
+    text-align: center;
+  }
+
+  header ul {
+    flex-direction: column;
+    margin-top: 15px;
+  }
+
+  header ul li {
+    margin: 8px 0;
+  }
+
+  h1 {
+    font-size: 1.8rem;
+  }
+
+  h2.sbn {
+    font-size: 1.2rem;
+    padding: 0 10px;
+  }
+
+  p.ideia {
+    font-size: 0.9rem;
+    padding: 0 10px;
+  }
+
+  section.module.parallax {
+    height: 70vh !important;
+    background-attachment: scroll;
+  }
+
+  section.module.parallax h1 {
+    font-size: 2.2rem;
+    padding: 0 15px;
+  }
+
+  .container {
+    max-width: 90%;
+    padding: 0 10px;
+  }
+
+  .hipertensao-card {
+    padding: 1rem;
+    font-size: 0.9rem;
+  }
+
+  .hipertensao-card h3 {
+    font-size: 1rem;
+  }
+
+  .social-icons {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  #supportButton {
+    bottom: 15px;
+    left: 15px;
+    padding: 8px 15px;
+    font-size: 0.8rem;
+  }
+
+  #supportChat {
+    width: 90%;
+    left: 5%;
+  }
+
+  .form {
+    width: 90%;
+    padding: 1em;
+  }
+
+  .form-heading {
+    font-size: 1.4em;
+    margin: 1em 0;
+  }
+
+  .sendMessage-btn {
+    width: 100%;
+  }
+}
+
+/* Para notebooks */
+@media (max-width: 1366px) {
+
+  header {
+    width: 100%;
+    padding: 20px 40px;
+    flex-direction: column;
+    text-align: center;
+  }
+
+  header ul {
+    flex-direction: column;
+    margin-top: 15px;
+  }
+
+  header ul li {
+    margin: 8px 0;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+
+  h2.sbn {
+    font-size: 1.3rem;
+    padding: 0 15px;
+  }
+
+  p.ideia {
+    font-size: 1rem;
+    padding: 0 15px;
+  }
+
+  section.module.parallax {
+    height: 80vh !important;
+    background-attachment: scroll;
+  }
+
+  section.module.parallax h1 {
+    font-size: 2.4rem;
+    padding: 0 20px;
+  }
+
+  .container {
+    max-width: 95%;
+    padding: 0 20px;
+  }
+
+  .hipertensao-card {
+    padding: 1.5rem;
+    font-size: 1rem;
+  }
+
+  .hipertensao-card h3 {
+    font-size: 1.1rem;
+  }
+
+  .social-icons {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  #supportButton {
+    bottom: 20px;
+    left: 20px;
+    padding: 10px 18px;
+    font-size: 0.9rem;
+  }
+
+  #supportChat {
+    width: 85%;
+    left: 7.5%;
+  }
+
+  .form {
+    width: 85%;
+    padding: 1.5em;
+  }
+
+  .form-heading {
+    font-size: 1.5em;
+    margin: 1em 0;
+  }
+
+  .sendMessage-btn {
+    width: 100%;
+  }
+}
